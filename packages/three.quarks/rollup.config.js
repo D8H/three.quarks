@@ -1,6 +1,6 @@
 import {nodeResolve} from '@rollup/plugin-node-resolve';
 import commonjs from '@rollup/plugin-commonjs';
-import babel from '@rollup/plugin-babel';
+//import babel from '@rollup/plugin-babel';
 import terser from '@rollup/plugin-terser';
 import typescript from '@rollup/plugin-typescript';
 import ts from 'typescript';
@@ -69,7 +69,8 @@ export const lib = {
     },
     browser: {
         input: './src/index.ts',
-        external: Object.keys(globals),
+        external: ['three'],
+        // external: Object.keys(globals),
         plugins: [
             //wgslPlugin(),
             nodeResolve({
@@ -79,11 +80,12 @@ export const lib = {
                 include: 'node_modules/**',
                 ignoreGlobal: false,
             }),
-            babel({
-                extensions,
-                include: ['src/**/*'],
-                babelHelpers: 'bundled',
-            }),
+            typescript()
+            // babel({
+            //     extensions,
+            //     include: ['src/**/*'],
+            //     babelHelpers: 'bundled',
+            // }),
         ],
         output: [
             {
