@@ -1,3 +1,27 @@
+# Build for GDevelop extension
+
+- Run `npm install`
+- Run `npm run build`
+- Open `packages/three.quarks/dist/three.quarks.js`
+- Replace `tree` by `THREE`
+- Remove enum exports
+- Copy the inside of the packaging function
+
+```JS
+    exports.RenderMode = void 0;
+    (function (RenderMode) {
+        ...
+    })(exports.RenderMode || (exports.RenderMode = {}));
+```
+
+```JS
+    let RenderMode = void 0;
+    (function (RenderMode) {
+        ...
+    })(RenderMode || (RenderMode = {}));
+```
+
+
 # three.quarks ✨
 
 [![npm][npm]][npm-url]
