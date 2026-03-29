@@ -1,7 +1,7 @@
 import {Behavior} from './Behavior';
 import {Particle} from '../Particle';
 import {Bezier, IntervalValue, ValueGeneratorFromJSON} from '../functions';
-import {Vector3} from '../math';
+import {Vector3} from 'three';
 import {Sequencer, SequencerFromJSON} from '../sequencers/Sequencer';
 
 /**

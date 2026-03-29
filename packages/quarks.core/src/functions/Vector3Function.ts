@@ -1,6 +1,6 @@
 import {FunctionValueGenerator, ValueGenerator, ValueGeneratorFromJSON} from './ValueGenerator';
 import {GeneratorMemory} from './GeneratorMemory';
-import {Vector3} from '../math';
+import {Vector3} from 'three';
 import {FunctionJSON} from './FunctionJSON';
 import {Vector3Generator} from './Vector3Generator';
 

@@ -1,7 +1,7 @@
 import {Behavior} from './Behavior';
 import {Particle} from '../Particle';
 import {EmissionState, IParticleSystem, IEmitter} from '../IParticleSystem';
-import {Matrix4, Quaternion, Vector3} from '../math';
+import {Matrix4, Quaternion, Vector3} from 'three';
 import { ONE_VEC3, Z_VEC3 } from '../util/MathUtil';
 
 export enum SubParticleEmitMode {

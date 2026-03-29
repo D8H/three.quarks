@@ -6,7 +6,6 @@ import {
     ShapeJSON,
     JsonMetaData,
     IParticleSystem,
-    Vector3 as QuarksVector3,
     Plugin,
 } from 'quarks.core';
 
@@ -110,11 +109,11 @@ export class MeshSurfaceEmitter implements EmitterShape {
         this._tempB.sub(this._tempA);
         this._tempC.sub(this._tempA);
         this._tempA.addScaledVector(this._tempB, u1).addScaledVector(this._tempC, u2);
-        p.position.copy(this._tempA as unknown as QuarksVector3);
+        p.position.copy(this._tempA);
 
         // velocity based on tri normal
         this._tempA.copy(this._tempB).cross(this._tempC).normalize();
-        p.velocity.copy(this._tempA as unknown as QuarksVector3).normalize().multiplyScalar(p.startSpeed);
+        p.velocity.copy(this._tempA).normalize().multiplyScalar(p.startSpeed);
         /*p.position.applyMatrix4(this._mesh.matrixWorld);
         p.velocity.applyMatrix3(this._mesh.normalMatrix);*/
     }

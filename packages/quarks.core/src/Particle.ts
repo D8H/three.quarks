@@ -1,4 +1,4 @@
-import {Matrix4, Quaternion, Vector3, Vector4} from './math';
+import {Matrix4, Quaternion, Vector3, Vector4} from 'three';
 import {EmissionState} from './IParticleSystem';
 import {LinkedList} from './util/LinkedList';
 import {GeneratorMemory} from './functions';

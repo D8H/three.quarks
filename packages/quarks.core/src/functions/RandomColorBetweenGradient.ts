@@ -1,5 +1,5 @@
 import {FunctionColorGenerator} from './ColorGenerator';
-import {Vector4} from '../math';
+import {Vector4} from 'three';
 import {FunctionJSON} from './FunctionJSON';
 import {Gradient} from './Gradient';
 import {GeneratorMemory} from './GeneratorMemory';

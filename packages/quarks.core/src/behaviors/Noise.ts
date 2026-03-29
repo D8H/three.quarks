@@ -1,6 +1,6 @@
 import {Behavior} from './Behavior';
 import {Particle} from '../Particle';
-import {Quaternion, Vector3} from '../math';
+import {Quaternion, Vector3} from 'three';
 import SimplexNoise from '../util/SimplexNoise';
 import {ConstantValue, FunctionValueGenerator, ValueGenerator, ValueGeneratorFromJSON} from '../functions';
 import {randomInt} from '../util/MathUtil';

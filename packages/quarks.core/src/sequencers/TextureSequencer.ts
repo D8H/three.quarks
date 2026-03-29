@@ -1,5 +1,5 @@
 import {Sequencer} from './Sequencer';
-import {Vector2, Vector3} from '../math';
+import {Vector2, Vector3} from 'three';
 
 export class TextureSequencer implements Sequencer {
     locations: Vector2[] = [];

@@ -1,4 +1,4 @@
-import {Vector4} from '../math';
+import {Vector4} from 'three';
 import {FunctionJSON} from './FunctionJSON';
 import {ColorToJSON, JSONToColor} from '../util/JSONUtil';
 import {RandomColor} from './RandomColor';

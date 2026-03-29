@@ -25,11 +25,6 @@ import {
     EmissionState,
     GeneratorMemory,
     TrailSettings, SerializationOptions, StretchedBillBoardSettings,
-    Vector3,
-    Vector4,
-    Matrix3,
-    Matrix4,
-    Quaternion,
     Vector3Generator, ParticleSystemEvent, ParticleSystemEventType,
 } from 'quarks.core';
 import {MetaData, ParticleEmitter} from './ParticleEmitter';
@@ -45,6 +40,11 @@ import {
     Texture,
     Material,
     MeshBasicMaterial,
+    Vector3,
+    Vector4,
+    Matrix3,
+    Matrix4,
+    Quaternion,
 } from 'three';
 import {RenderMode} from './VFXBatch';
 import {
@@ -896,7 +896,10 @@ export class ParticleSystem implements IParticleSystem {
             }
             if (this.worldSpace) {
                 particle.position.applyMatrix4(matrix);
-                particle.startSize.multiply(scale).abs();
+                particle.startSize.multiply(scale);
+                particle.startSize.x = Math.abs(particle.startSize.x);
+                particle.startSize.y = Math.abs(particle.startSize.y);
+                particle.startSize.z = Math.abs(particle.startSize.z);
                 particle.size.copy(particle.startSize);
                 particle.velocity.multiply(scale).applyMatrix3(this.normalMatrix);
                 if (particle.rotation && particle.rotation instanceof Quaternion) {

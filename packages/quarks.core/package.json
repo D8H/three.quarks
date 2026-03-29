@@ -43,5 +43,12 @@
   "bugs": {
     "url": "https://github.com/Alchemist0823/three.quarks/issues"
   },
-  "homepage": "https://quarks.art"
+  "homepage": "https://quarks.art",
+  "peerDependencies": {
+    "three": "0.160.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.160.0",
+    "three": "0.160.0"
+  }
 }

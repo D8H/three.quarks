@@ -14,7 +14,7 @@ const banner = `/**
  */`;
 
 const production = process.env.NODE_ENV === 'production';
-const globals = {};
+const globals = {three: 'THREE'};
 const extensions = ['.js', '.jsx', '.ts', '.tsx'];
 
 export const lib = {

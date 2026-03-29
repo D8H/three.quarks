@@ -1,7 +1,7 @@
 import {EmitterShape, ShapeJSON} from './EmitterUtil';
 import {Particle} from '../Particle';
 import {IParticleSystem} from '../IParticleSystem';
-import { Matrix4, Quaternion } from '../math';
+import { Matrix4, Quaternion } from 'three';
 import { UP_VEC3, ZERO_VEC3 } from '../util/MathUtil';
 
 /**

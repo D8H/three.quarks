@@ -1,4 +1,4 @@
-import { Vector3 } from "../math";
+import { Vector3 } from "three";
 
 export function randomInt(a: number, b: number): number {
     return Math.floor(Math.random() * (b - a)) + a;

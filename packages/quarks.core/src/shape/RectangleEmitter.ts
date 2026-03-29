@@ -1,7 +1,7 @@
 
 import { ConstantValue, FunctionValueGenerator, GeneratorMemory, ValueGenerator, ValueGeneratorFromJSON } from "../functions";
 import { EmissionState, IParticleSystem } from "../IParticleSystem";
-import { Matrix4, Quaternion } from "../math";
+import { Matrix4, Quaternion } from "three";
 import { Particle } from "../Particle";
 import { UP_VEC3, ZERO_VEC3 } from "../util/MathUtil";
 import { EmitterMode, EmitterShape, getValueFromEmitterMode, ShapeJSON } from "./EmitterUtil";

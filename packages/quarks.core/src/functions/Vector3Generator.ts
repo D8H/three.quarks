@@ -1,6 +1,6 @@
 import {GeneratorMemory} from './GeneratorMemory';
 import {FunctionJSON} from './FunctionJSON';
-import {Vector3} from '../math';
+import {Vector3} from 'three';
 import {Vector3Function} from './Vector3Function';
 import {ConstantValue} from './ConstantValue';
 

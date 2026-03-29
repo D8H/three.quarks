@@ -53,14 +53,14 @@
   },
   "homepage": "https://quarks.art",
   "peerDependencies": {
-    "three": ">=0.182.0"
+    "three": "0.160.0"
   },
   "dependencies": {
     "quarks.core": "*"
   },
   "devDependencies": {
     "@types/jest": "^30.0.0",
-    "@types/three": "^0.182.0",
-    "three": "^0.182.0"
+    "@types/three": "^0.160.0",
+    "three": "0.160.0"
   }
 }

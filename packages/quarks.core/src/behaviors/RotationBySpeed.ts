@@ -1,7 +1,7 @@
 import {Behavior} from './Behavior';
 import {Particle} from '../Particle';
 import {FunctionValueGenerator, ValueGenerator, ValueGeneratorFromJSON} from '../functions/ValueGenerator';
-import {Quaternion} from '../math';
+import {Quaternion} from 'three';
 import {IntervalValue} from '../functions';
 
 /**

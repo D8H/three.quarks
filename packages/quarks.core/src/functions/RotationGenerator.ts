@@ -1,5 +1,5 @@
 import {FunctionJSON} from './FunctionJSON';
-import {Quaternion} from '../math';
+import {Quaternion} from 'three';
 import {RandomQuatGenerator} from './RandomQuatGenerator';
 import {AxisAngleGenerator} from './AxisAngleGenerator';
 import {EulerGenerator} from './EulerGenerator';

@@ -1,4 +1,4 @@
-import {Vector3, Vector4} from '../math';
+import {Vector3, Vector4} from 'three';
 
 export const ColorToJSON = (color: Vector4) => {
     return {r: color.x, g: color.y, b: color.z, a: color.w};

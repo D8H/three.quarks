@@ -1,8 +1,8 @@
 import {RotationGenerator} from './RotationGenerator';
-import {Euler, Quaternion} from '../math';
+import {Euler, Quaternion} from 'three';
 import {FunctionValueGenerator, ValueGenerator, ValueGeneratorFromJSON} from './ValueGenerator';
 import {FunctionJSON} from './FunctionJSON';
-import {EulerOrder} from '../math';
+import {EulerOrder} from 'three';
 import {GeneratorMemory} from './GeneratorMemory';
 
 export class EulerGenerator implements RotationGenerator {

@@ -1,6 +1,6 @@
 import {EmitterMode, EmitterShape, getValueFromEmitterMode, ShapeJSON} from './EmitterUtil';
 import {Particle} from '../Particle';
-import {MathUtils, Matrix4, Quaternion} from '../math';
+import {MathUtils, Matrix4, Quaternion} from 'three';
 import {
     ConstantValue,
     FunctionValueGenerator,

@@ -1,4 +1,4 @@
-import {Matrix4, Vector3} from './math';
+import {Matrix4, Vector3} from 'three';
 import {IParticle} from './Particle';
 import {FunctionValueGenerator, ValueGenerator} from './functions';
 export interface EmissionState {

@@ -1,6 +1,6 @@
 import {Behavior} from './Behavior';
 import {Particle, SpriteParticle} from '../Particle';
-import {Quaternion} from '../math';
+import {Quaternion} from 'three';
 import {RotationGenerator, RotationGeneratorFromJSON} from '../functions';
 
 const IdentityQuaternion = new Quaternion();

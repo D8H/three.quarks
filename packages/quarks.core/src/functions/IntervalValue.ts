@@ -1,5 +1,5 @@
 import {ValueGenerator} from './ValueGenerator';
-import {MathUtils} from '../math';
+import {MathUtils} from 'three';
 import {FunctionJSON} from './FunctionJSON';
 import {GeneratorMemory} from './GeneratorMemory';
 

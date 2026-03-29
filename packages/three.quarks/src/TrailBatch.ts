@@ -1,4 +1,4 @@
-import {Matrix4, Quaternion, RecordState, Matrix3,TrailParticle, Vector3,Vector2} from 'quarks.core';
+import {RecordState, TrailParticle} from 'quarks.core';
 import {
     AdditiveBlending,
     ShaderMaterial,
@@ -6,6 +6,11 @@ import {
     DynamicDrawUsage,
     BufferGeometry,
     BufferAttribute, Object3D,
+    Matrix4,
+    Quaternion,
+    Matrix3,
+    Vector3,
+    Vector2
 } from 'three';
 
 import trail_frag from './shaders/trail_frag.glsl';

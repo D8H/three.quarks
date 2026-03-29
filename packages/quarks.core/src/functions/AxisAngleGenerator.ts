@@ -1,5 +1,5 @@
 import {FunctionValueGenerator, ValueGenerator, ValueGeneratorFromJSON} from './ValueGenerator';
-import {Quaternion, Vector3} from '../math';
+import {Quaternion, Vector3} from 'three';
 import {FunctionJSON} from './FunctionJSON';
 import {RotationGenerator} from './RotationGenerator';
 import {GeneratorMemory} from './GeneratorMemory';

@@ -1,4 +1,4 @@
-import {Quaternion} from '../math';
+import {Quaternion} from 'three';
 import {FunctionJSON} from './FunctionJSON';
 import {RotationGenerator} from './RotationGenerator';
 import {GeneratorMemory} from './GeneratorMemory';
