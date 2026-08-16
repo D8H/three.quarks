@@ -391,7 +391,7 @@ export class SpriteBatch extends VFXBatch {
             this.offsetBuffer.needsUpdate = true;
 
             this.sizeBuffer.clearUpdateRanges();
-            this.sizeBuffer.addUpdateRange(0, index);
+            this.sizeBuffer.addUpdateRange(0, index * 3);
             this.sizeBuffer.needsUpdate = true;
 
             this.colorBuffer.clearUpdateRanges();
